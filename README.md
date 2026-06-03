@@ -1,0 +1,1 @@
+Super Gym es una página web diseñada para mostrar información del gimnasio de manera rápida y accesible. Incluye membresías, horarios, promociones, rutinas de entrenamiento, productos disponibles y datos de contacto. El sitio está optimizado para celulares y computadoras, permitiendo que los usuarios accedan fácilmente mediante un enlace o código QR.
